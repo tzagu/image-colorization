@@ -218,3 +218,40 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datasets and downloaded files
+/datasets/
+/data/
+/downloads/
+
+# Model outputs
+/checkpoints/
+/outputs/
+*.pt
+*.pth
+*.ckpt
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Hugging Face caches
+.cache/
+hf-cache/
+
+# Linux crash dumps
+core
+core.[0-9]*
+
+# Additional model formats
+*.safetensors
+*.onnx
