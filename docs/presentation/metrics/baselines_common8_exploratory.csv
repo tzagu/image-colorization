@@ -1,0 +1,8 @@
+model,n,psnr_rgb_db_mean,ssim_rgb_mean,lpips_alexnet_mean,benchmark_status
+zero_ab_grayscale,8,23.9370,0.9405,0.1962,exploratory_not_verified_independent
+coco_cnn,8,24.1564,0.9338,0.1606,exploratory_not_verified_independent
+coco_gan,8,23.1934,0.9154,0.1939,exploratory_not_verified_independent
+places365_cnn,8,23.5961,0.9277,0.1890,exploratory_not_verified_independent
+places365_gan,8,23.9811,0.9375,0.1837,exploratory_not_verified_independent
+imagenet_cnn,8,23.8768,0.9368,0.1647,exploratory_not_verified_independent
+imagenet_gan,8,24.4709,0.9419,0.1877,exploratory_not_verified_independent

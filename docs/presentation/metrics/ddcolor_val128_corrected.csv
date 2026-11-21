@@ -1,0 +1,4 @@
+model,n,psnr_dataset_db,psnr_finite_image_mean_db,psnr_exact_match_count,rgb_ssim_mean,rgb_ssim_std_sample,lpips_alex_mean,lpips_alex_std_sample
+grayscale,128,20.929616,23.185073,2,0.915201,0.074151,0.223371,0.096668
+pretrained,128,21.916961,23.534063,0,0.888231,0.072063,0.136426,0.060863
+finetuned,128,23.483434,25.445506,0,0.921841,0.063763,0.121065,0.058461
